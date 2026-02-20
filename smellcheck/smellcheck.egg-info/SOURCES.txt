@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+setup.py
+smellcheck/__init__.py
+smellcheck/cli.py
+smellcheck.egg-info/PKG-INFO
+smellcheck.egg-info/SOURCES.txt
+smellcheck.egg-info/dependency_links.txt
+smellcheck.egg-info/entry_points.txt
+smellcheck.egg-info/requires.txt
+smellcheck.egg-info/top_level.txt
